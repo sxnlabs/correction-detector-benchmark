@@ -2,6 +2,8 @@
 
 Regex, small fine-tuned model or LLM, measured on a correction-detection task: see `README.md`. Private data never enters this public repository (`.gitignore`, `tests/test_repo_privacy.py`).
 
+PR history in `docs/history/pulls/` (GitHub pull requests imported on 2026-12-30).
+
 <!-- trunk:begin -->
 ## trunk workflow
 

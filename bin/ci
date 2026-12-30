@@ -1,0 +1,11 @@
+#!/bin/bash
+# The trunk gate (`trunk gate ci`) runs this in the VM `ci` of the Mac server, with uv and the Python of
+# .python-version first on PATH: the locked environment, ruff, then the tests. Tests that need private
+# data, a downloaded model or Hermes skip themselves, as they do on any machine without them.
+# Runnable by hand from the repo root.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+uv sync --frozen
+uv run --frozen ruff check .
+uv run --frozen pytest
